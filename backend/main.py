@@ -26,10 +26,10 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-    "http://127.0.0.1:5500",
-    "http://localhost:5500",
-    os.getenv("FRONTEND_URL", "")
-], # Restrict this to your frontend URL in production
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+        "https://bandit-quest-frontend-uar-vishnupriyan-gs-projects.vercel.app"
+    ],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
