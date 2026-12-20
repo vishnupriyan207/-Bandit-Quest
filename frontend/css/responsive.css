@@ -1,0 +1,199 @@
+/* ==============================
+   TABLET RESPONSIVENESS
+================================ */
+
+@media screen and (max-width: 992px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .treasure-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .comparison-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media screen and (max-width: 600px) {
+
+    /* Header */
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .header nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header nav a {
+        font-size: 14px;
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 45px 10px 35px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    /* Statistics */
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px 10px;
+    }
+
+    .stat-card h3 {
+        font-size: 12px;
+    }
+
+    .stat-card p {
+        font-size: 21px;
+    }
+
+    /* Game */
+
+    .game-section {
+        padding: 20px 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    /* Controls */
+
+    .control-panel {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .control-group select {
+        width: 100%;
+    }
+
+    /* Treasure boxes */
+
+    .treasure-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .treasure-box {
+        padding: 22px 10px;
+        font-size: 15px;
+    }
+
+    .box-icon {
+        font-size: 42px;
+    }
+
+    /* Buttons */
+
+    .game-actions {
+        flex-direction: column;
+    }
+
+    .primary-button,
+    .secondary-button {
+        width: 100%;
+    }
+
+    /* Results */
+
+    .result-card {
+        padding: 18px 10px;
+    }
+
+    /* Recommendation */
+
+    .recommendation-card {
+        padding: 25px 15px;
+    }
+
+    .recommendation-card h1 {
+        font-size: 35px;
+    }
+
+    /* Analytics */
+
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-card {
+        padding: 20px;
+    }
+
+    /* Comparison */
+
+    .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+
+    .footer {
+        font-size: 13px;
+        padding: 20px 10px;
+    }
+
+}
+
+
+/* ==============================
+   SMALL MOBILE SCREENS
+================================ */
+
+@media screen and (max-width: 360px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .treasure-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+}
